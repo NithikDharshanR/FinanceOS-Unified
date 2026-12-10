@@ -6,7 +6,6 @@ pandas
 numpy
 scipy
 scikit-learn
-duckdb
 python-dotenv
 pydantic-settings
 httpx
