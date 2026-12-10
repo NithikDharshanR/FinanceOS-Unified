@@ -1,0 +1,12 @@
+fastapi==0.161.1
+uvicorn[standard]
+sqlalchemy
+simpy
+pandas
+numpy
+scipy
+scikit-learn
+duckdb
+python-dotenv
+pydantic-settings
+httpx
